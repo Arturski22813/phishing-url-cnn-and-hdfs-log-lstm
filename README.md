@@ -74,6 +74,3 @@ outputs/     splits, test scores, results_0*.json, red-team and case-file output
 figures/     plots used in the report
 ```
 
-## AI use
-
-Generative AI (Claude, Anthropic) was used for code and report drafting; see Appendix B of the report.
