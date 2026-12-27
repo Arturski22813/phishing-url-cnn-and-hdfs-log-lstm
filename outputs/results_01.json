@@ -1,0 +1,128 @@
+{
+ "rows": 235795,
+ "phishing": 100945,
+ "legitimate": 134850,
+ "phishing_share": 0.42810492164804176,
+ "unique_domains": 220086,
+ "unique_urls": 235370,
+ "class_comparison": {
+  "length (median)": {
+   "legitimate (0)": 27.0,
+   "phishing (1)": 34.0,
+   "AUC alone": 0.7218
+  },
+  "starts https:// (share/mean)": {
+   "legitimate (0)": 1.0,
+   "phishing (1)": 0.4874,
+   "AUC alone": 0.7563
+  },
+  "starts http:// (share/mean)": {
+   "legitimate (0)": 0.0,
+   "phishing (1)": 0.5126,
+   "AUC alone": 0.7563
+  },
+  "contains www. (share/mean)": {
+   "legitimate (0)": 1.0,
+   "phishing (1)": 0.4145,
+   "AUC alone": 0.7927
+  },
+  "dots (share/mean)": {
+   "legitimate (0)": 2.1617,
+   "phishing (1)": 2.3847,
+   "AUC alone": 0.5363
+  },
+  "slashes (share/mean)": {
+   "legitimate (0)": 2.0,
+   "phishing (1)": 3.0192,
+   "AUC alone": 0.7993
+  },
+  "digits (share/mean)": {
+   "legitimate (0)": 0.0506,
+   "phishing (1)": 4.3382,
+   "AUC alone": 0.7285
+  },
+  "has query ? (share/mean)": {
+   "legitimate (0)": 0.0,
+   "phishing (1)": 0.0608,
+   "AUC alone": 0.5304
+  },
+  "ends with / (share/mean)": {
+   "legitimate (0)": 0.0,
+   "phishing (1)": 0.3647,
+   "AUC alone": 0.6823
+  }
+ },
+ "split": {
+  "train": {
+   "urls": 164994,
+   "phishing_share": 0.42877922833557586,
+   "domains": 154041,
+   "share of rows": 0.6997349392480756
+  },
+  "val": {
+   "urls": 35499,
+   "phishing_share": 0.42927969801966254,
+   "domains": 33007,
+   "share of rows": 0.15055026612099492
+  },
+  "test": {
+   "urls": 35302,
+   "phishing_share": 0.423772024247918,
+   "domains": 33038,
+   "share of rows": 0.1497147946309294
+  }
+ },
+ "overlap": {
+  "domain": {
+   "train & val": 0,
+   "train & test": 0,
+   "val & test": 0
+  },
+  "group": {
+   "train & val": 0,
+   "train & test": 0,
+   "val & test": 0
+  },
+  "url": {
+   "train & val": 0,
+   "train & test": 0,
+   "val & test": 0
+  }
+ },
+ "tfidf_grid": [
+  {
+   "C": 0.1,
+   "val PR-AUC": 0.9984746490576989,
+   "fit s": 5.25120706499996
+  },
+  {
+   "C": 1.0,
+   "val PR-AUC": 0.9989598770227772,
+   "fit s": 5.239877604000014
+  },
+  {
+   "C": 10.0,
+   "val PR-AUC": 0.9991577419665456,
+   "fit s": 8.154723482000009
+  }
+ ],
+ "tfidf_C": 10,
+ "tfidf_val": {
+  "n": 35499,
+  "positives": 15239,
+  "pr_auc": 0.9991577419665456,
+  "f1": 0.9974032804128456,
+  "precision": 0.9992096944151738,
+  "recall": 0.9956033860489534,
+  "fpr": 0.0005923000987166831,
+  "tn": 20248,
+  "fp": 12,
+  "fn": 67,
+  "tp": 15172
+ },
+ "format_check": {
+  "val_pr_auc_raw": 0.9991577419665456,
+  "val_pr_auc_normalised": 0.944963543521879,
+  "change": -0.054194198444666664
+ }
+}

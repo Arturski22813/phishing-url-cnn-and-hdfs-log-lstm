@@ -1,0 +1,51 @@
+{
+ "forecast": [
+  {
+   "set": "URLs, Char-CNN (unseen domains)",
+   "PR-AUC": 0.9989131522712237,
+   "95% CI low": 0.9985817214708672,
+   "95% CI high": 0.9992043162963918,
+   "positive share": 0.423772024247918,
+   "alerts per 10k (test mix)": 4219.024417880007,
+   "false alarms per 10k negatives": 1.9663749877101564,
+   "recall": 0.9953208556149733
+  },
+  {
+   "set": "Log blocks, LSTM (all)",
+   "PR-AUC": 0.9989564195263383,
+   "95% CI low": 0.9977984053480031,
+   "95% CI high": 0.9997951521359442,
+   "positive share": 0.02928888888888889,
+   "alerts per 10k (test mix)": 292.44444444444446,
+   "false alarms per 10k negatives": 3.662835950734856,
+   "recall": 0.9863429438543247
+  },
+  {
+   "set": "Log blocks, LSTM (unseen sequences)",
+   "PR-AUC": 0.9928590808487263,
+   "95% CI low": 0.9850204647865461,
+   "95% CI high": 0.998511318495625,
+   "positive share": 0.19463869463869463,
+   "alerts per 10k (test mix)": 1934.7319347319346,
+   "false alarms per 10k negatives": 72.3589001447178,
+   "recall": 0.9640718562874252
+  }
+ ],
+ "mail": [
+  {
+   "phishing share of emails": 0.001,
+   "alerts per 10k emails": 11.91761716887218,
+   "false alarms per 10k emails": 1.9644086127224463
+  },
+  {
+   "phishing share of emails": 0.01,
+   "alerts per 10k emails": 101.4787967993304,
+   "false alarms per 10k emails": 1.9467112378330549
+  },
+  {
+   "phishing share of emails": 0.05,
+   "alerts per 10k emails": 499.52848404581135,
+   "false alarms per 10k emails": 1.8680562383246486
+  }
+ ]
+}

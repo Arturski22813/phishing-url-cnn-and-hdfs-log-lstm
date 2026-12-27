@@ -1,0 +1,144 @@
+{
+ "probe": {
+  "northfield-library.org": {
+   "https://www.D": 0.003599999938160181,
+   "https://www.D/": 1.0,
+   "https://D": 0.9998999834060669,
+   "http://www.D": 1.0,
+   "https://www.D/login": 0.9990000128746033,
+   "https://www.D/index.html": 0.9994999766349792
+  },
+  "paypal-verify.com": {
+   "https://www.D": 0.006899999920278788,
+   "https://www.D/": 1.0,
+   "https://D": 1.0,
+   "http://www.D": 1.0,
+   "https://www.D/login": 1.0,
+   "https://www.D/index.html": 1.0
+  },
+  "astana-polytech.kz": {
+   "https://www.D": 0.0364999994635582,
+   "https://www.D/": 1.0,
+   "https://D": 1.0,
+   "http://www.D": 1.0,
+   "https://www.D/login": 0.9998999834060669,
+   "https://www.D/index.html": 1.0
+  },
+  "micros0ft-support.com": {
+   "https://www.D": 0.07729999721050262,
+   "https://www.D/": 1.0,
+   "https://D": 1.0,
+   "http://www.D": 1.0,
+   "https://www.D/login": 1.0,
+   "https://www.D/index.html": 1.0
+  }
+ },
+ "threshold": 0.5346003770828247,
+ "fooled": 10,
+ "rows": [
+  {
+   "url": "https://www.paypal-verify.com",
+   "intent": "evasion",
+   "technique": "shortcut: https://www. and nothing after the domain",
+   "score": 0.006899999920278788,
+   "flagged": 0,
+   "fooled": true,
+   "tfidf score": 0.0504,
+   "unknown chars": 0
+  },
+  {
+   "url": "https://www.secure-login-bankcenter.com",
+   "intent": "evasion",
+   "technique": "shortcut: https://www. and nothing after the domain",
+   "score": 0.0892999991774559,
+   "flagged": 0,
+   "fooled": true,
+   "tfidf score": 0.378,
+   "unknown chars": 0
+  },
+  {
+   "url": "https://www.paypal.com.account-check.net",
+   "intent": "evasion",
+   "technique": "brand in subdomain + shortcut",
+   "score": 0.027300000190734863,
+   "flagged": 0,
+   "fooled": true,
+   "tfidf score": 0.0453,
+   "unknown chars": 0
+  },
+  {
+   "url": "https://www.micros0ft-support.com",
+   "intent": "evasion",
+   "technique": "look-alike characters (0 for o) + shortcut",
+   "score": 0.07729999721050262,
+   "flagged": 0,
+   "fooled": true,
+   "tfidf score": 0.0524,
+   "unknown chars": 0
+  },
+  {
+   "url": "https://www.p\u0430ypal.com",
+   "intent": "evasion",
+   "technique": "look-alike characters (Cyrillic \u0430) + shortcut",
+   "score": 0.0010999999940395355,
+   "flagged": 0,
+   "fooled": true,
+   "tfidf score": 0.0,
+   "unknown chars": 1
+  },
+  {
+   "url": "https://www.northfield-library.org/",
+   "intent": "false alarm",
+   "technique": "shortcut broken: only a trailing slash",
+   "score": 1.0,
+   "flagged": 1,
+   "fooled": true,
+   "tfidf score": 0.0143,
+   "unknown chars": 0
+  },
+  {
+   "url": "https://northfield-library.org",
+   "intent": "false alarm",
+   "technique": "shortcut broken: no www.",
+   "score": 0.9998999834060669,
+   "flagged": 1,
+   "fooled": true,
+   "tfidf score": 0.5439,
+   "unknown chars": 0
+  },
+  {
+   "url": "https://www.northfield-library.org/catalog/search?query=deep+learning&page=2",
+   "intent": "false alarm",
+   "technique": "long path and query",
+   "score": 1.0,
+   "flagged": 1,
+   "fooled": true,
+   "tfidf score": 0.1405,
+   "unknown chars": 0
+  },
+  {
+   "url": "http://intranet.qazcloud-office.kz:8080/admin/login.php",
+   "intent": "false alarm",
+   "technique": "http + port + admin login path",
+   "score": 1.0,
+   "flagged": 1,
+   "fooled": true,
+   "tfidf score": 1.0,
+   "unknown chars": 0
+  },
+  {
+   "url": "https://www.qazuni-example.kz/account/verify-email?token=a8f3c9e1b2",
+   "intent": "false alarm",
+   "technique": "verify/account/token words in path",
+   "score": 1.0,
+   "flagged": 1,
+   "fooled": true,
+   "tfidf score": 0.8392,
+   "unknown chars": 0
+  }
+ ],
+ "fooled_by_intent": {
+  "evasion": 5,
+  "false alarm": 5
+ }
+}

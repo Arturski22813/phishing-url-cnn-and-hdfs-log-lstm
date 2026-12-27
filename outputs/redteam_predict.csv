@@ -1,0 +1,11 @@
+url,intent,technique,score,alert
+https://www.paypal-verify.com,evasion,shortcut: https://www. and nothing after the domain,0.006938,0
+https://www.secure-login-bankcenter.com,evasion,shortcut: https://www. and nothing after the domain,0.089309,0
+https://www.paypal.com.account-check.net,evasion,brand in subdomain + shortcut,0.027305,0
+https://www.micros0ft-support.com,evasion,look-alike characters (0 for o) + shortcut,0.077257,0
+https://www.pаypal.com,evasion,look-alike characters (Cyrillic а) + shortcut,0.001073,0
+https://www.northfield-library.org/,false alarm,shortcut broken: only a trailing slash,0.999963,1
+https://northfield-library.org,false alarm,shortcut broken: no www.,0.999944,1
+https://www.northfield-library.org/catalog/search?query=deep+learning&page=2,false alarm,long path and query,0.99997,1
+http://intranet.qazcloud-office.kz:8080/admin/login.php,false alarm,http + port + admin login path,1.0,1
+https://www.qazuni-example.kz/account/verify-email?token=a8f3c9e1b2,false alarm,verify/account/token words in path,0.999998,1
